@@ -3,7 +3,7 @@
 Give an agent built with the [AI SDK](https://ai-sdk.dev/docs/introduction) a WhatsApp number. It sends your approved templates and answers customers over the official WhatsApp Business API, through [ArabyBot](https://arabybot.com/?lang=en), a Meta Business Partner. You decide in code who it may write to.
 
 ```bash
-npm install github:arabybot/ai-sdk-whatsapp ai zod
+npm install @arabybot/ai-sdk ai zod
 ```
 
 ```ts
